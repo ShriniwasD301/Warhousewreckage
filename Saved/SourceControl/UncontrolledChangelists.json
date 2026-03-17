@@ -1,0 +1,17 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/unreal engine/Warhousewreckage/Content/StarterContent/Architecture/Floor_400x400.uasset",
+				"C:/unreal engine/Warhousewreckage/Content/StarterContent/Maps/Minimal_Default.umap",
+				"C:/unreal engine/Warhousewreckage/Content/StarterContent/Maps/BP_projectile.uasset",
+				"C:/unreal engine/Warhousewreckage/Content/Main.umap",
+				"C:/unreal engine/Warhousewreckage/Content/IndustryPropsPack6/Meshes/SM_Barrel01.uasset",
+				"C:/unreal engine/Warhousewreckage/Content/SM_Barrel01_BlueprintCus.uasset"
+			]
+		}
+	]
+}
